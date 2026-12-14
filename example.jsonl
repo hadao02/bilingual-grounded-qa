@@ -1,0 +1,3 @@
+{"key":"1","article":"trip","passage":"The train stops in Tainan.","question":"Where does the train stop?","answers":["Tainan"],"stratum":"en_pos","prediction":"Tainan"}
+{"key":"2","article":"trip","passage":"The train stops in Tainan.","question":"When does it leave?","answers":[],"stratum":"en_neg","prediction":"[NO_ANSWER]"}
+{"key":"3","article":"garden","passage":"花園裡有兩棵樹。","question":"有幾棵樹？","answers":["兩棵"],"stratum":"zh_pos","prediction":"「兩棵」"}
